@@ -1,0 +1,18 @@
+{
+  "version": "0.2.0",
+  "configurations": [
+    {
+      "name": "Debug Python tests",
+      "type": "debugpy",
+      "request": "launch",
+      "module": "unittest",
+      "args": ["discover", "-s", "src/__tests__/python", "-v"],
+      "cwd": "${workspaceFolder}/1-linked-list",
+      "console": "integratedTerminal",
+      "justMyCode": true,
+      "env": {
+        "PYDEVD_USE_SYS_MONITORING": "0"
+      }
+    }
+  ]
+}
