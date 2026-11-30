@@ -35,9 +35,9 @@ class TestDoublyLinkedList(unittest.TestCase):
     def test_remove_from_front(self):
         dll = self.dll
 
-        dll.push(1)
-        dll.push(2)
-        dll.push(3)
+        dll.shift(3)
+        dll.shift(2)
+        dll.shift(1)
 
         self.assertEqual(dll.unshift(), 1)
 

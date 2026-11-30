@@ -12,21 +12,26 @@ class DoublyLinkedList:
     def shift(self, value):
         new_node = Node(value)
         new_node.next = self.head
+
         if self.head:
             self.head.prev = new_node
         else:
             self.tail = new_node
         self.head = new_node
+
         return new_node
 
     def push(self, value):
         new_node = Node(value)
         new_node.prev = self.tail
+
         if self.tail:
             self.tail.next = new_node
         else:
             self.head = new_node
+        
         self.tail = new_node
+        
         return new_node
 
     def unshift(self):
@@ -46,8 +51,8 @@ class DoublyLinkedList:
     def pop(self):
         if not self.tail:
             return None
-        removed_node = self.tail.value
 
+        removed_node = self.tail.value
         self.tail = self.tail.prev
         
         if self.tail:
