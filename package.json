@@ -4,7 +4,8 @@
   "description": "",
   "main": "index.js",
   "scripts": {
-    "test:python": "cd 1-linked-list && python3 -m unittest discover -s src/__tests__/python"
+    "test:typescript:linked-list": "vitest run 1-linked-list/node/__tests__/linked-list.test.ts",
+    "test:python:linked-list": "cd 1-linked-list/python && python3 -m unittest discover -s __tests__"
   },
   "keywords": [],
   "author": "",
@@ -17,5 +18,9 @@
     }
   },
   "packageManager": "pnpm@12.23.0",
-  "type": "module"
+  "type": "module",
+  "devDependencies": {
+    "typescript": "^7.0.2",
+    "vitest": "^5.1.2"
+  }
 }

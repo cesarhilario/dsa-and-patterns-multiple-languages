@@ -6,13 +6,29 @@
       "type": "debugpy",
       "request": "launch",
       "module": "unittest",
-      "args": ["discover", "-s", "src/__tests__/python", "-v"],
-      "cwd": "${workspaceFolder}/1-linked-list",
+      "args": ["discover", "-s", "__tests__", "-v"],
+      "cwd": "${workspaceFolder}/1-linked-list/python",
       "console": "integratedTerminal",
       "justMyCode": true,
       "env": {
         "PYDEVD_USE_SYS_MONITORING": "0"
       }
+    },
+    {
+      "name": "Debug TypeScript tests",
+      "type": "node",
+      "request": "launch",
+      "program": "${workspaceFolder}/node_modules/vitest/vitest.mjs",
+      "args": [
+        "run",
+        "--no-file-parallelism",
+        "1-linked-list/node/__tests__/linked-list.test.ts"
+      ],
+      "cwd": "${workspaceFolder}",
+      "autoAttachChildProcesses": true,
+      "skipFiles": ["<node_internals>/**", "**/node_modules/**"],
+      "smartStep": true,
+      "console": "integratedTerminal"
     }
   ]
 }
