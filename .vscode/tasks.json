@@ -1,0 +1,15 @@
+{
+  "version": "2.0.0",
+  "tasks": [
+    {
+      "label": "kotlin: testClasses",
+      "type": "shell",
+      "command": "./gradlew testClasses",
+      "options": {
+        "cwd": "${workspaceFolder}/1-linked-list/kotlin"
+      },
+      "group": "build",
+      "problemMatcher": []
+    }
+  ]
+}

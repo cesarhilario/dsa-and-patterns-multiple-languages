@@ -29,6 +29,17 @@
       "skipFiles": ["<node_internals>/**", "**/node_modules/**"],
       "smartStep": true,
       "console": "integratedTerminal"
+    },
+    {
+      "name": "Debug Kotlin tests",
+      "type": "intellij_gradle",
+      "request": "launch",
+      "mainClass": "DebugTestsKt",
+      "file": "${workspaceFolder}/1-linked-list/kotlin/src/test/kotlin/DebugTests.kt",
+      "projectPath": ":linked-list-kotlin",
+      "sourceSet": "test",
+      "cwd": "${workspaceFolder}/1-linked-list/kotlin",
+      "console": "integratedTerminal"
     }
   ]
 }
