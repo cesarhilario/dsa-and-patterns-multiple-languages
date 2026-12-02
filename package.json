@@ -6,7 +6,8 @@
   "scripts": {
     "test:typescript:linked-list": "vitest run 1-linked-list/node/__tests__/linked-list.test.ts",
     "test:python:linked-list": "cd 1-linked-list/python && python3 -m unittest discover -s __tests__",
-    "test:kotlin:linked-list": "cd 1-linked-list/kotlin && ./gradlew test"
+    "test:kotlin:linked-list": "cd 1-linked-list/kotlin && ./gradlew test",
+    "test:swift:linked-list": "cd 1-linked-list/swift && swift test"
   },
   "keywords": [],
   "author": "",

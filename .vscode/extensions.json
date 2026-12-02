@@ -1,3 +1,7 @@
 {
-  "recommendations": ["fwcd.kotlin", "jetbrains.kotlin-server"]
+  "recommendations": [
+    "fwcd.kotlin",
+    "jetbrains.kotlin-server",
+    "swiftlang.swift-vscode"
+  ]
 }

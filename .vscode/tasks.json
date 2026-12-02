@@ -10,6 +10,16 @@
       },
       "group": "build",
       "problemMatcher": []
+    },
+    {
+      "label": "swift: build tests",
+      "type": "shell",
+      "command": "swift build --build-tests --enable-swift-testing",
+      "options": {
+        "cwd": "${workspaceFolder}/1-linked-list/swift"
+      },
+      "group": "build",
+      "problemMatcher": []
     }
   ]
 }

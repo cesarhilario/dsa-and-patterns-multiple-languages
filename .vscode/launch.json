@@ -40,6 +40,31 @@
       "sourceSet": "test",
       "cwd": "${workspaceFolder}/1-linked-list/kotlin",
       "console": "integratedTerminal"
+    },
+    {
+      "name": "Debug Swift tests",
+      "type": "swift",
+      "request": "launch",
+      "program": "/Library/Developer/CommandLineTools/usr/libexec/swift/pm/swiftpm-testing-helper",
+      "args": [
+        "--test-bundle-path",
+        "${workspaceFolder}/1-linked-list/swift/.build/out/Products/Debug/LinkedListTests.xctest/Contents/MacOS/LinkedListTests",
+        "${workspaceFolder}/1-linked-list/swift/.build/out/Products/Debug/LinkedListTests.xctest/Contents/MacOS/LinkedListTests",
+        "--testing-library",
+        "swift-testing"
+      ],
+      "cwd": "${workspaceFolder}/1-linked-list/swift",
+      "env": {
+        "DYLD_FRAMEWORK_PATH": "/Library/Developer/CommandLineTools/Library/Developer/Frameworks",
+        "DYLD_LIBRARY_PATH": "/Library/Developer/CommandLineTools/Library/Developer/usr/lib"
+      },
+      "testType": "swift-testing",
+      "preLaunchTask": "swift: build tests",
+      "preRunCommands": [
+        "target modules add \"${workspaceFolder}/1-linked-list/swift/.build/out/Products/Debug/LinkedListTests.xctest/Contents/MacOS/LinkedListTests\""
+      ],
+      "runInTerminal": false,
+      "console": "internalConsole"
     }
   ]
 }
