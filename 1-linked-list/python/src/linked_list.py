@@ -38,7 +38,7 @@ class DoublyLinkedList:
         if not self.head:
             return None
 
-        removed_node = self.head.value
+        removedValue = self.head.value
         self.head = self.head.next
         
         if self.head:
@@ -46,13 +46,13 @@ class DoublyLinkedList:
         else:
             self.tail = None
         
-        return removed_node
+        return removedValue
     
     def pop(self):
         if not self.tail:
             return None
 
-        removed_node = self.tail.value
+        removedValue = self.tail.value
         self.tail = self.tail.prev
         
         if self.tail:
@@ -60,4 +60,4 @@ class DoublyLinkedList:
         else:
             self.head = None
             
-        return removed_node
+        return removedValue

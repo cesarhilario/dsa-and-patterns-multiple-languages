@@ -42,7 +42,7 @@ class DoublyLinkedList<T> {
             return
         }
 
-        const removed_node = this.head.value;
+        const removedValue = this.head.value;
         this.head = this.head.next;
         
         if (this.head) {
@@ -52,7 +52,7 @@ class DoublyLinkedList<T> {
         }
 
 
-        return removed_node;
+        return removedValue;
     }
 
     pop(): T | void {
@@ -60,7 +60,7 @@ class DoublyLinkedList<T> {
             return
         }
 
-        const removed_value = this.tail?.value;
+        const removedValue = this.tail?.value;
         this.tail = this.head.next;
 
         if(this.tail) {
@@ -69,7 +69,7 @@ class DoublyLinkedList<T> {
             this.head = null
         }
 
-        return removed_value;
+        return removedValue;
     }
 }
 
