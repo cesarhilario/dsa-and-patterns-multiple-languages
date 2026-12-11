@@ -2,6 +2,9 @@
   "recommendations": [
     "fwcd.kotlin",
     "jetbrains.kotlin-server",
-    "swiftlang.swift-vscode"
+    "swiftlang.swift-vscode",
+    "ms-dotnettools.csharp",
+    "ms-vscode.cpptools",
+    "Dart-Code.dart-code"
   ]
 }

@@ -65,6 +65,37 @@
       ],
       "runInTerminal": false,
       "console": "internalConsole"
+    },
+    {
+      "name": "Debug C# tests",
+      "type": "coreclr",
+      "request": "launch",
+      "preLaunchTask": "csharp: build tests",
+      "program": "${workspaceFolder}/1-linked-list/csharp/bin/Debug/net10.0/LinkedList.dll",
+      "args": [],
+      "cwd": "${workspaceFolder}/1-linked-list/csharp",
+      "console": "integratedTerminal",
+      "justMyCode": true,
+      "stopAtEntry": false
+    },
+    {
+      "name": "Debug C++ tests",
+      "type": "cppdbg",
+      "request": "launch",
+      "preLaunchTask": "cpp: build tests",
+      "program": "${workspaceFolder}/1-linked-list/cpp/build/linked_list_tests",
+      "args": [],
+      "cwd": "${workspaceFolder}/1-linked-list/cpp",
+      "console": "integratedTerminal",
+      "stopAtEntry": false,
+      "MIMode": "lldb"
+    },
+    {
+      "name": "Debug Dart tests",
+      "type": "dart",
+      "request": "launch",
+      "program": "test/doubly_linked_list_test.dart",
+      "cwd": "${workspaceFolder}/1-linked-list/dart"
     }
   ]
 }

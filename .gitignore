@@ -24,5 +24,13 @@ build/
 .build/
 .swiftpm/
 
+# C#
+bin/
+obj/
+
+# Dart
+.dart_tool/
+.packages
+
 # macOS
 .DS_Store

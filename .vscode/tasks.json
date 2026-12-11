@@ -20,6 +20,26 @@
       },
       "group": "build",
       "problemMatcher": []
+    },
+    {
+      "label": "csharp: build tests",
+      "type": "shell",
+      "command": "dotnet build",
+      "options": {
+        "cwd": "${workspaceFolder}/1-linked-list/csharp"
+      },
+      "group": "build",
+      "problemMatcher": "$msCompile"
+    },
+    {
+      "label": "cpp: build tests",
+      "type": "shell",
+      "command": "mkdir -p build && clang++ -std=c++20 -g -O0 -Wall -Wextra -I include -o build/linked_list_tests tests/doubly_linked_list_tests.cpp",
+      "options": {
+        "cwd": "${workspaceFolder}/1-linked-list/cpp"
+      },
+      "group": "build",
+      "problemMatcher": "$gcc"
     }
   ]
 }

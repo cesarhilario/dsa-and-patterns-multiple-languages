@@ -7,7 +7,10 @@
     "test:typescript:linked-list": "vitest run 1-linked-list/node/__tests__/linked-list.test.ts",
     "test:python:linked-list": "cd 1-linked-list/python && python3 -m unittest discover -s __tests__",
     "test:kotlin:linked-list": "cd 1-linked-list/kotlin && ./gradlew test",
-    "test:swift:linked-list": "cd 1-linked-list/swift && swift test"
+    "test:swift:linked-list": "cd 1-linked-list/swift && swift test",
+    "test:csharp:linked-list": "cd 1-linked-list/csharp && dotnet test",
+    "test:cpp:linked-list": "cd 1-linked-list/cpp && mkdir -p build && clang++ -std=c++20 -g -O0 -Wall -Wextra -I include -o build/linked_list_tests tests/doubly_linked_list_tests.cpp && ./build/linked_list_tests",
+    "test:dart:linked-list": "cd 1-linked-list/dart && dart test"
   },
   "keywords": [],
   "author": "",
