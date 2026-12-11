@@ -1,0 +1,10 @@
+{
+  "configurations": [
+    {
+      "name": "linked-list-cpp",
+      "includePath": ["${workspaceFolder}/1-linked-list/cpp/include"],
+      "cppStandard": "c++17"
+    }
+  ],
+  "version": 4
+}
