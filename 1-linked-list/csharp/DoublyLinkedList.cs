@@ -19,21 +19,74 @@ public sealed class DoublyLinkedList<T>
 
     public Node<T> Shift(T value)
     {
-        throw new NotImplementedException();
+        Node<T> newNode = new(value);
+        newNode.Next = this.Head;
+
+        if (this.Head != null)
+        {
+            this.Head.Prev = newNode;
+        } else {
+            this.Tail = newNode;
+        }
+
+        this.Head = newNode;
+
+        return newNode;
     }
 
     public Node<T> Push(T value)
     {
-        throw new NotImplementedException();
+        Node<T> newNode = new(value);
+        newNode.Prev = this.Tail;
+
+        if (this.Tail != null)
+        {
+            this.Tail.Next = newNode;
+        } else {
+            this.Head = newNode;
+        }
+
+        this.Tail = newNode;
+        return newNode;
     }
 
     public T? Unshift()
     {
-        throw new NotImplementedException();
+        if(this.Head == null)
+        {
+            return default;
+        }
+
+        T removedValue = this.Head.Value;
+        this.Head = this.Head.Next;
+
+        if(this.Head != null)
+        {
+            this.Head.Prev = null;
+        } else {
+            this.Tail = null;
+        }
+
+        return removedValue;
     }
 
     public T? Pop()
     {
-        throw new NotImplementedException();
+        if(this.Tail == null)
+        {
+            return default;
+        }
+
+        T removedValue = this.Tail.Value;
+        this.Tail = this.Tail.Prev;
+
+        if(this.Tail != null)
+        {
+            this.Tail.Next = null;
+        } else {
+            this.Tail = null;
+        }
+
+        return removedValue;
     }
 }
